@@ -1,0 +1,17 @@
+{
+  "name": "delivery-platform",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @delivery/api-server dev",
+    "dev:customer": "pnpm --filter @delivery/customer-app dev",
+    "dev:driver": "pnpm --filter @delivery/driver-app dev",
+    "dev:admin": "pnpm --filter @delivery/admin-dashboard dev",
+    "build:api": "pnpm --filter @delivery/api-server build",
+    "build:customer": "pnpm --filter @delivery/customer-app build",
+    "build:driver": "pnpm --filter @delivery/driver-app build",
+    "build:admin": "pnpm --filter @delivery/admin-dashboard build",
+    "build:all": "pnpm build:api && pnpm build:customer && pnpm build:driver && pnpm build:admin",
+    "db:push": "pnpm --filter @delivery/api-server db:push"
+  }
+}
